@@ -1,0 +1,53 @@
+{
+  "source": "aesan",
+  "id": "aesan-2026-94-amp",
+  "url": "https://www.aesan.gob.es/alertas/2026_94_amp",
+  "ref": "ES2026/747",
+  "title": "Ampliación de información sobre la alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa y mezcla de pimientas procedentes de Brasil (Ref. ES2026/747)",
+  "date": "2026-12-18",
+  "category": null,
+  "summary": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) amplía la información relativa a la alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa y mezcla de pimientas procedentes de Brasil (Ref. ES2026/747)",
+  "hazard": "otros",
+  "hazard_label": "Otros riesgos",
+  "allergens": [],
+  "products": [
+    {
+      "name": "Pimienta variada en grano",
+      "packaging": "envasado en bolsa de plástico",
+      "weight": "55 g",
+      "temperature": "Ambiente"
+    }
+  ],
+  "brands": [
+    "El Corte Inglés"
+  ],
+  "distribution": "Como ampliación de la información transmitida el día de hoy, la comunidad autónoma de Castilla y León ha informado a la Agencia Española de Seguridad Alimentaria y Nutrición, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la redistribución a la Central de Compras de El Corte Inglés de bolsas de pimienta variada en grano marca el Corte Inglés. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización",
+  "regions": [
+    "castilla-y-leon"
+  ],
+  "nationwide": false,
+  "supermarkets": [
+    "el-corte-ingles"
+  ],
+  "recommendations": [
+    "Se recomienda a las personas que tengan en su domicilio productos incluidos en esta alerta se abstengan de consumirlos.",
+    "Se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos. En el caso de haber consumido alguno de los productos afectados y presentar alguna sintomatología compatible con lo descrito anteriormente, se recomienda acudir a un centro de salud."
+  ],
+  "images": [
+    "https://www.aesan.gob.es/dam/jcr:e73226a7-a349-4ad9-b7de-6fa08e0b6c9d/Logo+Bandera+Gob.+Min+25+aniv.webp",
+    "https://www.aesan.gob.es/dam/jcr:0c5c62e5-4696-4097-a99d-3da468ee0b31/Pimienta%20verde%20en%20grano.2026-12-18-20-17-21.png",
+    "https://www.aesan.gob.es/dam/jcr:e1402346-7fbc-44ac-bda1-28bb10385b63/Fotografia%20aesan%201.2026-12-18-14-19-40.png",
+    "https://www.aesan.gob.es/dam/jcr:a984022d-444f-430a-8a3f-e0073f941d79/Fotografia%20aesan%202.2026-12-18-14-20-04.png",
+    "https://www.aesan.gob.es/dam/jcr:6119a43a-f69e-4253-8274-307e46f6c331/Fotografia%20aesan%203.2026-12-18-14-20-51.png",
+    "https://www.aesan.gob.es/dam/jcr:6aa53649-28e7-4bf7-bbfe-fb13ff803690/Fotografia%20aesan%204.2026-12-18-14-21-38.png",
+    "https://www.aesan.gob.es/dam/jcr:485f79a3-b1b6-4888-a0d2-8c3434c8bde0/Fotografia%20aesan%205.2026-12-18-14-22-10.png",
+    "https://www.aesan.gob.es/dam/jcr:af7b744b-fd1e-41e9-97a4-fbde10c55097/Fotografia%20aesan%206.2026-12-18-14-22-36.png",
+    "https://www.aesan.gob.es/dam/jcr:2078aa0c-3d41-46ed-a079-5c70a56c87a9/Fotografia%20aesan%207.2026-12-18-14-22-59.png",
+    "https://www.aesan.gob.es/dam/jcr:5b36873c-9522-48c2-9384-fd5865f1838e/Fotografia%20aesan%208.2026-12-18-14-23-59.png",
+    "https://www.aesan.gob.es/dam/jcr:ebbd501e-8a34-4b9e-97c6-f4f0a0528f9d/logo_aesan.png",
+    "https://www.aesan.gob.es/dam/jcr:37a062ea-c8e4-4396-bcdf-fe78999d3c04/Logo+Bandera+Gob.+Min+25+aniv-62px.webp"
+  ],
+  "first_seen": "2026-12-18T21:12:48+00:00",
+  "history": [],
+  "last_checked": "2026-12-18T21:12:48+00:00"
+}

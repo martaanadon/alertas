@@ -12,7 +12,7 @@
   "allergens": [],
   "products": [],
   "brands": [],
-  "distribution": "Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Asturias, Cantabria, Castilla y León, Castilla - La Mancha, Comunidad de Madrid, Comunidad Valenciana, Extremadura, Galicia, Islas Baleares, La Rioja, Navarra, País Vasco y Región de Murcia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización",
+  "distribution": "Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Asturias, Cantabria, Castilla y León, Castilla - La Mancha, Cataluña, Comunidad de Madrid, Comunidad Valenciana, Extremadura, Galicia, Islas Baleares, La Rioja, Navarra, País Vasco y Región de Murcia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización",
   "regions": [
     "andalucia",
     "aragon",
@@ -20,6 +20,7 @@
     "baleares",
     "cantabria",
     "castilla-y-leon",
+    "cataluna",
     "comunidad-valenciana",
     "extremadura",
     "galicia",
@@ -53,7 +54,10 @@
   "history": [
     {
       "changed": "2026-12-17T13:29:37+00:00"
+    },
+    {
+      "changed": "2026-12-18T21:12:44+00:00"
     }
   ],
-  "last_checked": "2026-12-18T13:01:50+00:00"
+  "last_checked": "2026-12-18T21:12:44+00:00"
 }
