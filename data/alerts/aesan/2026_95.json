@@ -1,0 +1,155 @@
+{
+  "source": "aesan",
+  "id": "aesan-2026-95",
+  "url": "https://www.aesan.gob.es/alertas/2026_95",
+  "ref": "ES2026/756",
+  "title": "Alerta por presencia de semillas de Abrus precatorius en sazonadores de pimienta procedentes de España (Ref. ES2026/756)",
+  "date": "2026-12-21",
+  "category": null,
+  "summary": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de varias marcas y fechas de caducidad.",
+  "hazard": "otros",
+  "hazard_label": "Otros riesgos",
+  "allergens": [],
+  "products": [
+    {
+      "name": "Cinc pebres gra",
+      "brand": "BONPREU",
+      "weight": "40 g",
+      "temperature": "Ambiente"
+    },
+    {
+      "name": "Cinc pebres gra",
+      "brand": "BONPREU",
+      "packaging": "Envase con molinillo",
+      "weight": "40 g",
+      "temperature": "Ambiente"
+    },
+    {
+      "name": "Molinillo 5 pimientas sazonador",
+      "brand": "CARREFOUR",
+      "weight": "40 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas",
+      "weight": "180 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas grinder (con molinillo)",
+      "brand": "DANI",
+      "weight": "180 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas",
+      "brand": "DANI",
+      "packaging": "Bote Pet 750ml",
+      "weight": "325 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas",
+      "brand": "DANI",
+      "weight": "40 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Hierbas y Bayas silvestres",
+      "brand": "DANI",
+      "weight": "20 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas. Molinillo",
+      "brand": "DINO",
+      "weight": "40 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas",
+      "brand": "GOURMET",
+      "weight": "180 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas",
+      "weight": "40 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco pimientas grano sazonador",
+      "brand": "IFA/ELIGES",
+      "weight": "40 g",
+      "temperature": "Ambiente"
+    },
+    {
+      "name": "Cinco pimientas sazonador molinillo",
+      "brand": "IFA/ELIGES",
+      "weight": "40 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cinco Pimientas Sazonador",
+      "brand": "QUALITY",
+      "packaging": "Bote PET 1565 ml",
+      "weight": "600 g",
+      "temperature": "ambiente"
+    },
+    {
+      "name": "Cuatro pimientas molinillo",
+      "brand": "VEGECAMPO",
+      "temperature": "Ambiente"
+    },
+    {
+      "name": "Cuatro pimientas molinillo",
+      "brand": "VEGECAMPO",
+      "temperature": "ambiente"
+    }
+  ],
+  "brands": [
+    "BONPREU",
+    "CARREFOUR",
+    "DANI",
+    "DINO",
+    "GOURMET",
+    "IFA/ELIGES",
+    "QUALITY",
+    "VEGECAMPO"
+  ],
+  "distribution": "Según la información disponible, la distribución inicial ha sido a casi todo el territorio nacional. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización.",
+  "regions": [],
+  "nationwide": true,
+  "supermarkets": [
+    "carrefour",
+    "bonpreu"
+  ],
+  "recommendations": [
+    "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+    "Se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos. En el caso de haber consumido alguno de los productos afectados y presentar alguna sintomatología compatible con lo descrito anteriormente, se recomienda acudir a un centro de salud."
+  ],
+  "images": [
+    "https://www.aesan.gob.es/dam/jcr:e73226a7-a349-4ad9-b7de-6fa08e0b6c9d/Logo+Bandera+Gob.+Min+25+aniv.webp",
+    "https://www.aesan.gob.es/dam/jcr:1d29e0e4-9f23-495e-99f5-15b321513000/Sazonador%20pimienta%201.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:f89e9d9a-b0c8-4372-985a-48fdc5e88c51/SAzonador%20pimienta%202.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:70e567a1-8a89-4c16-9a79-b8cfb413a32f/Sazonador%20pimienta%203.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:934ed2b5-4c34-4149-a567-73aa05e5a500/Sazonador%20pimienta%204.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:222466de-1d2b-419e-91dd-7b18741d8287/Sazonador%20pimienta%205.2026-12-21-18-40-39.png",
+    "https://www.aesan.gob.es/dam/jcr:2483a5a9-2b66-4afd-bb60-e3ff41f5164d/Sazonador%20pimienta%206.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:c3a8b558-e180-4662-8664-0c14bccad542/Sazonador%20pimienta%207.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:ef86e8c3-2fb4-4ddb-83bb-10117cc4a2da/Sazonador%20pimienta%208.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:b90d9ef1-77aa-44da-bcc5-4c26bbea4aa3/Sazonador%20pimienta%209.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:44270d8e-2c12-4b8f-bc4c-6fb2e926d73d/Sazonador%20pimienta%2010.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:e455f81a-43a5-4adb-a770-e4b30fe12b4b/Sazonador%20pimienta%2011.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:0eb57e16-4a0f-4d80-af78-cacd112af059/Sazonador%20pimienta%2012.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:93550e46-9f37-4cdb-8746-8e9d6be735f6/Sazonador%20pimienta%2013.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:f1dae91d-3104-477b-9c16-84889151a0d1/Sazonador%20pimienta%2014.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:0614a9a0-3a0c-47eb-9f22-048e5e02e375/Sazonador%20pimienta%2015.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:b073f9bd-563b-4ce7-b8ef-ad8a76552692/Sazonador%20pimienta%2016.2026-12-21-18-40-39.jpg",
+    "https://www.aesan.gob.es/dam/jcr:ebbd501e-8a34-4b9e-97c6-f4f0a0528f9d/logo_aesan.png",
+    "https://www.aesan.gob.es/dam/jcr:37a062ea-c8e4-4396-bcdf-fe78999d3c04/Logo+Bandera+Gob.+Min+25+aniv-62px.webp"
+  ],
+  "first_seen": "2026-12-21T23:38:36+00:00",
+  "history": [],
+  "last_checked": "2026-12-21T23:38:36+00:00"
+}
