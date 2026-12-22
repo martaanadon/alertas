@@ -11,12 +11,16 @@
   "hazard_label": "Otros riesgos",
   "allergens": [],
   "products": [],
-  "brands": [],
-  "distribution": "Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Cataluña y País Vasco, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización La semilla de Abrus precatorius es tóxica a dosis muy bajas, 0,1-1 μg/kg, tanto por ingesta directa como por contacto a través de heridas en la piel. La sintomatología puede comenzar pasadas seis horas de la ingesta, aunque en términos generales suele demorarse de uno a tres días. El principal grupo de manifestaciones clínicas son las del tracto gastrointestinal, pudiendo aparecer dolor abdominal, vómitos (con sangre) diarrea y diarrea con sangre. A nivel del sistema nervioso central se ha descrito deterioro del nivel de conciencia, temblor generalizado, convulsiones y excepcionalmente encefalitis aguda desmielinizante y edema cerebral. Se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos. En el caso de haber consumido alguno de los productos afectados y presentar alguna sintomatología compatible con lo descrito anteriormente, se recomienda acudir a un centro de salud.",
+  "brands": [
+    "Onena"
+  ],
+  "distribution": "Como ampliación de la información transmitida el pasado día 18/12/2026, las comunidades autónomas de Navarra y Madrid han informado a la Agencia Española de Seguridad Alimentaria y Nutrición, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la redistribución de pimienta multicolor de la marca Onena y Pimienta rosa de las marcas: Onena, Club del Gourmet y Regional Co, en diferentes presentaciones. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Cataluña y País Vasco, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización La semilla de Abrus precatorius es tóxica a dosis muy bajas, 0,1-1 μg/kg, tanto por ingesta directa como por contacto a través de heridas en la piel. La sintomatología puede comenzar pasadas seis horas de la ingesta, aunque en términos generales suele demorarse de uno a tres días. El principal grupo de manifestaciones clínicas son las del tracto gastrointestinal, pudiendo aparecer dolor abdominal, vómitos (con sangre) diarrea y diarrea con sangre. A nivel del sistema nervioso central se ha descrito deterioro del nivel de conciencia, temblor generalizado, convulsiones y excepcionalmente encefalitis aguda desmielinizante y edema cerebral. Se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos. En el caso de haber consumido alguno de los productos afectados y presentar alguna sintomatología compatible con lo descrito anteriormente, se recomienda acudir a un centro de salud.",
   "regions": [
     "andalucia",
     "aragon",
     "cataluna",
+    "madrid",
+    "navarra",
     "pais-vasco"
   ],
   "nationwide": false,
@@ -26,6 +30,11 @@
   ],
   "images": [
     "https://www.aesan.gob.es/dam/jcr:e73226a7-a349-4ad9-b7de-6fa08e0b6c9d/Logo+Bandera+Gob.+Min+25+aniv.webp",
+    "https://www.aesan.gob.es/dam/jcr:8dcb82ba-ad35-4e80-94e0-5e2c7b6e03b5/Ampliaci%C3%B3n%20pimienta%201.2026-12-22-14-26-13.png",
+    "https://www.aesan.gob.es/dam/jcr:20e54a01-c60b-4d85-9322-211718f3d649/Ampliaci%C3%B3n%20pimienta%202.2026-12-22-14-26-13.png",
+    "https://www.aesan.gob.es/dam/jcr:f6e91e00-29a9-4241-886d-7e88ad339fe4/Ampliaci%C3%B3n%20pimienta%203.2026-12-22-14-26-13.png",
+    "https://www.aesan.gob.es/dam/jcr:dbaaf67a-2447-4646-add4-550c7173e4eb/Ampliaci%C3%B3n%20pimienta%204.2026-12-22-14-26-13.png",
+    "https://www.aesan.gob.es/dam/jcr:354cabaa-6c23-4bae-a3dd-a5d7fc37ba13/Ampliaci%C3%B3n%20pimienta%205.2026-12-22-14-26-13.png",
     "https://www.aesan.gob.es/dam/jcr:e1402346-7fbc-44ac-bda1-28bb10385b63/Fotografia%20aesan%201.2026-12-18-14-19-40.png",
     "https://www.aesan.gob.es/dam/jcr:a984022d-444f-430a-8a3f-e0073f941d79/Fotografia%20aesan%202.2026-12-18-14-20-04.png",
     "https://www.aesan.gob.es/dam/jcr:6119a43a-f69e-4253-8274-307e46f6c331/Fotografia%20aesan%203.2026-12-18-14-20-51.png",
@@ -38,6 +47,10 @@
     "https://www.aesan.gob.es/dam/jcr:37a062ea-c8e4-4396-bcdf-fe78999d3c04/Logo+Bandera+Gob.+Min+25+aniv-62px.webp"
   ],
   "first_seen": "2026-12-18T21:12:47+00:00",
-  "history": [],
-  "last_checked": "2026-12-21T23:38:33+00:00"
+  "history": [
+    {
+      "changed": "2026-12-22T14:22:42+00:00"
+    }
+  ],
+  "last_checked": "2026-12-22T14:22:42+00:00"
 }
