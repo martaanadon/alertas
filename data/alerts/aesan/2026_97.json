@@ -1,0 +1,49 @@
+{
+  "source": "aesan",
+  "id": "aesan-2026-97",
+  "url": "https://www.aesan.gob.es/alertas/2026_97",
+  "ref": "ES2026/753",
+  "title": "Alerta por posible presencia de semillas de Abrus precatorius, altamente tóxicas, en aceite picante procedente de España (Ref. ES2026/753)",
+  "date": "2026-12-23",
+  "category": null,
+  "summary": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en acete picante de la marca CAP D'URDET. Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+  "hazard": "otros",
+  "hazard_label": "Otros riesgos",
+  "allergens": [],
+  "products": [
+    {
+      "name": "Aceite de oliva virgen extra y GUINDILLA, LAUREL Y PIMIENTA",
+      "brand": "CAP D'URDET",
+      "packaging": "Envase de cristal",
+      "temperature": "Ambiente"
+    }
+  ],
+  "brands": [
+    "CAP D'URDET"
+  ],
+  "distribution": "Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Islas Baleares, Canarias, Cantabria, Cataluña, Galicia y Comunidad Valenciana, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización.",
+  "regions": [
+    "baleares",
+    "canarias",
+    "cantabria",
+    "cataluna",
+    "comunidad-valenciana",
+    "galicia"
+  ],
+  "nationwide": false,
+  "supermarkets": [],
+  "recommendations": [
+    "Se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos. En el caso de haber consumido alguno de los productos afectados y presentar alguna sintomatología compatible con lo descrito anteriormente, se recomienda acudir a un centro de salud."
+  ],
+  "images": [
+    "https://www.aesan.gob.es/dam/jcr:e73226a7-a349-4ad9-b7de-6fa08e0b6c9d/Logo+Bandera+Gob.+Min+25+aniv.webp",
+    "https://www.aesan.gob.es/dam/jcr:ccab0535-cc34-4c21-ba34-f32073fef0d5/image5.2026-12-23-11-45-35.png",
+    "https://www.aesan.gob.es/dam/jcr:be04c9d3-0f41-4dad-8a41-8944e50794a6/image7.2026-12-23-11-47-28.png",
+    "https://www.aesan.gob.es/dam/jcr:12944fdd-c0be-4e60-aed0-574cd670d67e/image6.2026-12-23-11-46-39.png",
+    "https://www.aesan.gob.es/dam/jcr:ebbd501e-8a34-4b9e-97c6-f4f0a0528f9d/logo_aesan.png",
+    "https://www.aesan.gob.es/dam/jcr:37a062ea-c8e4-4396-bcdf-fe78999d3c04/Logo+Bandera+Gob.+Min+25+aniv-62px.webp"
+  ],
+  "first_seen": "2026-12-23T14:03:42+00:00",
+  "history": [],
+  "last_checked": "2026-12-23T14:03:42+00:00"
+}
