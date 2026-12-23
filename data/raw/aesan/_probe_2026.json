@@ -1,7 +1,7 @@
 {
- "new": 2,
+ "new": 0,
  "updated": 0,
- "unchanged": 7,
+ "unchanged": 9,
  "probe": {
   "2026_89": "2026_89",
   "2026_91": "2026_91",
@@ -34,5 +34,12 @@
   "2026_111": 404
  },
  "listed": 17,
- "errors": []
+ "errors": [
+  "2026_106: HTTPSConnectionPool(host='www.aesan.gob.es', port=443): Read timed out. (read timeout=30)",
+  "2026_107: HTTPSConnectionPool(host='www.aesan.gob.es', port=443): Read timed out. (read timeout=30)",
+  "2026_108: HTTPSConnectionPool(host='www.aesan.gob.es', port=443): Read timed out. (read timeout=30)",
+  "2026_109: HTTPSConnectionPool(host='www.aesan.gob.es', port=443): Read timed out. (read timeout=30)",
+  "2026_110: HTTPSConnectionPool(host='www.aesan.gob.es', port=443): Read timed out. (read timeout=30)",
+  "2026_111: HTTPSConnectionPool(host='www.aesan.gob.es', port=443): Read timed out. (read timeout=30)"
+ ]
 }
