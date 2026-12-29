@@ -1,0 +1,65 @@
+{
+  "source": "aesan",
+  "id": "aesan-2026-101",
+  "url": "https://www.aesan.gob.es/alertas/2026_101",
+  "ref": "ES2026/763",
+  "title": "Alerta por posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa procedentes de España con materia prima de Brasil (Ref. ES2026/763)",
+  "date": "2026-12-29",
+  "category": null,
+  "summary": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Valencia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de varias marcas y fechas de consumo preferente.",
+  "hazard": "otros",
+  "hazard_label": "Otros riesgos",
+  "allergens": [],
+  "products": [
+    {
+      "name": "Pimienta rosa • Nombre de marca. CHIQUILIN • Número de lote y fecha de consumo preferente: - 621223 05/2029 - 627211 07/2029 • Peso de unidad: 200 g • Temperatura: ambiente Se adjunta imagen disponible"
+    }
+  ],
+  "brands": [],
+  "distribution": "Según la información disponible, la distribución inicial ha sido a casi todo el territorio nacional. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización. Las semillas de Abrus precatorius contienen abrina, una toxina de elevada potencia incluso a dosis extremadamente bajas. La cocción doméstica habitual no destruye la toxina, por lo que el riesgo persiste incluso en alimentos cocinados. La sintomatología puede comenzar pasadas seis horas de la ingesta, aunque en términos generales suele demorarse de uno a tres días. El principal grupo de manifestaciones clínicas son las del tracto gastrointestinal, pudiendo aparecer dolor abdominal, vómitos (con sangre) diarrea y diarrea con sangre. A nivel del sistema nervioso central se ha descrito deterioro del nivel de conciencia, temblor generalizado, convulsiones y excepcionalmente encefalitis aguda desmielinizante y edema cerebral. Las semillas de Abrus precatorius pueden distinguirse macroscópicamente. Son duras, lisas y de forma ovoide o globosa. Son muy uniformes en tamaño, midiendo entre 5 y 7 mm de largo (unos 0,6 cm). Presentan una cubierta de color rojo escarlata muy brillante con una marcada mancha negra en la base.",
+  "regions": [],
+  "nationwide": true,
+  "supermarkets": [
+    "eroski",
+    "consum"
+  ],
+  "recommendations": [
+    "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+    "Se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos. En el caso de haber consumido alguno de los productos afectados y presentar alguna sintomatología compatible con lo descrito anteriormente, se recomienda acudir a un centro de salud."
+  ],
+  "images": [
+    "https://www.aesan.gob.es/dam/jcr:e73226a7-a349-4ad9-b7de-6fa08e0b6c9d/Logo+Bandera+Gob.+Min+25+aniv.webp",
+    "https://www.aesan.gob.es/dam/jcr:2531789b-6d03-44e7-a64f-cd18f3a1615a/01%20-%20Acierto%20-%20Molinillo%20de%20sal%20y%20pimientas%20-%2060%20g.2026-12-29-13-05-26.png",
+    "https://www.aesan.gob.es/dam/jcr:2ef2e3ac-e295-4f30-bb23-381c6ac9eeae/02%20-%20Acierto%20-%20Molinillo%205%20pimientas%20-%2035%20g.2026-12-29-13-05-44.png",
+    "https://www.aesan.gob.es/dam/jcr:6e29bbca-d7c4-4c6b-a266-2cdcf8eb88ff/03%20-%20Eroski%20-%20Molinillo%20mezcla%20de%20pimientas%20-%2055%20g.2026-12-29-13-06-09.png",
+    "https://www.aesan.gob.es/dam/jcr:abe1ca77-43d7-4fd5-832e-fe763436ba5a/04%20-%20Carnaval%20-%20Mix%20pimientas%20molinillo%20sazonador%20-%2035%20g.2026-12-29-13-06-35.png",
+    "https://www.aesan.gob.es/dam/jcr:9a6e46ad-3c60-411f-8d30-dab6e6db6f94/05%20-%20Consum%20-%20Molinillo%204%20bayas%20-%2055%20g.2026-12-29-13-07-02.png",
+    "https://www.aesan.gob.es/dam/jcr:48d5d700-2a6a-4268-8fff-63446f210db0/06%20-%20Diana%20-%20Molinillo%20pimientas%20mezcladas%20-%20150%20g.2026-12-29-13-07-21.png",
+    "https://www.aesan.gob.es/dam/jcr:cc98f2a5-b508-4a5c-8a9e-21e06a2565d4/07%20-%20La%20Cuna%20-%20Molinillo%20de%20sal%20y%20pimientas%20-%2060%20g.2026-12-29-13-07-46.png",
+    "https://www.aesan.gob.es/dam/jcr:f9338a45-af6f-468b-8c2e-3ee0ff08b845/08%20-%20Oro%20de%20Espana%20-%20Molinillo%20de%20sal%20y%20pimientas%20-%2060%20g.2026-12-29-13-08-05.png",
+    "https://www.aesan.gob.es/dam/jcr:eababa19-e53e-4aa3-8390-4d51c60ca722/09%20-%20Pepe%20la%20Sal%20-%20Molinillo%20pimientas%20mezcladas%20-%2035%20g.2026-12-29-13-08-32.jpg",
+    "https://www.aesan.gob.es/dam/jcr:891ed77b-e3c5-427e-b0d8-46a3dc442310/10%20-%20Salazar%20-%20Pimienta%20rosa%20-%20400%20g.2026-12-29-13-08-58.png",
+    "https://www.aesan.gob.es/dam/jcr:17f08b9d-e3ab-47cd-9348-3506eab66e7d/11%20-%20Mendoza%20-%20Molinillo%20pimientas%20mezcladas%20-%2035%20g.2026-12-29-13-09-20.png",
+    "https://www.aesan.gob.es/dam/jcr:5c0422b5-a5fa-4c96-92db-4b9fee8a5e41/12%20-%20Chiquilin%20-%20Bolsa%20pimienta%20rosa%20-%2025%20g.2026-12-29-13-09-48.jpg",
+    "https://www.aesan.gob.es/dam/jcr:e899ad3a-07f8-4912-9f73-6c7e0faedd04/13%20-%20Chiquilin%20-%20Bolsa%20pimientas%20mezcladas%20-%201000%20g.2026-12-29-13-10-52.jpg",
+    "https://www.aesan.gob.es/dam/jcr:ddf71ce2-4047-42fd-b791-d07778d05798/14%20-%20Chiquilin%20-%20Bolsa%20cinco%20pimientas%20mezcladas%20-%20250%20g.2026-12-29-13-11-16.jpg",
+    "https://www.aesan.gob.es/dam/jcr:70c88d0d-3919-497a-905c-36533ce0e1da/15%20-%20Chiquilin%20-%20Bote%20mini%20pimientas%20mezcladas%20-%20150%20g.2026-12-29-13-11-36.jpg",
+    "https://www.aesan.gob.es/dam/jcr:f8b9e68d-ecc7-41fc-80e6-39d5f65f1627/16%20-%20Chiquilin%20-%20Bote%20mini%20cinco%20pimientas%20mezcladas%20-%20150%20g.2026-12-29-13-11-57.jpg",
+    "https://www.aesan.gob.es/dam/jcr:f419503b-a44d-42f4-a2d7-014e2d4e1cc2/17%20-%20Chiquilin%20-%20Bote%20pimienta%20rosa%20-%20400%20g.2026-12-29-13-12-18.jpg",
+    "https://www.aesan.gob.es/dam/jcr:1bd390ce-5795-41d8-9ec4-9e26788b2265/18%20-%20Chiquilin%20-%20Bote%20pimientas%20mezcladas%20-%20700%20g.2026-12-29-13-12-37.jpg",
+    "https://www.aesan.gob.es/dam/jcr:1c36df89-90b8-4066-85aa-950ac7106298/19%20-%20Chiquilin%20-%20Bote%20cinco%20pimientas%20mezcladas%20-%20700%20g.2026-12-29-13-12-58.jpg",
+    "https://www.aesan.gob.es/dam/jcr:eecdd2fd-5e03-48ed-aa15-52e8bb961c05/20%20-%20Chiquilin%20-%20Pimienta%20rosa%20-%20200%20g.2026-12-29-13-13-28.jpg",
+    "https://www.aesan.gob.es/dam/jcr:69a012f7-2f4d-4ac5-9038-9155233411f6/21%20-%20Chiquilin%20-%20Pimientas%20mezcladas%20(cinco%20pimientas)%20-%20350%20g.2026-12-29-13-13-54.jpg",
+    "https://www.aesan.gob.es/dam/jcr:eeb236a7-4bcb-459c-a2aa-5adefbb7eb54/22%20-%20Chiquilin%20-%20Molinillo%20pimienta%20rosa%20-%2023%20g.2026-12-29-13-14-13.jpg",
+    "https://www.aesan.gob.es/dam/jcr:74c74191-f6bf-4e65-bdfa-3e3e8b84b09b/23%20-%20Chiquilin%20-%20Molinillo%20pimientas%20mezcladas%20-%2035%20g.2026-12-29-13-14-32.png",
+    "https://www.aesan.gob.es/dam/jcr:0b81caab-bd17-41ab-8131-aac431f9f71f/24%20-%20Chiquilin%20-%20Molinillo%20sal%20con%20pimienta%20-%2068%20g.2026-12-29-13-14-56.jpg",
+    "https://www.aesan.gob.es/dam/jcr:fa207d6f-14a2-4426-a74d-d9530f84733d/25%20-%20Chiquilin%20-%20Molinillo%20XL%20pimientas%20mezcladas%20-%20150%20g.2026-12-29-13-15-33.jpg",
+    "https://www.aesan.gob.es/dam/jcr:bb08307e-1c15-4d3c-b6d7-3c6fb43103b7/Semilla%20AP%201.2026-12-22-13-09-05.png",
+    "https://www.aesan.gob.es/dam/jcr:7ac8e1a7-a1ca-4682-991d-12eafd3405c2/Semilla%20AP%202.2026-12-22-13-06-54.png",
+    "https://www.aesan.gob.es/dam/jcr:ebbd501e-8a34-4b9e-97c6-f4f0a0528f9d/logo_aesan.png",
+    "https://www.aesan.gob.es/dam/jcr:37a062ea-c8e4-4396-bcdf-fe78999d3c04/Logo+Bandera+Gob.+Min+25+aniv-62px.webp"
+  ],
+  "first_seen": "2026-12-29T15:14:30+00:00",
+  "history": [],
+  "last_checked": "2026-12-29T15:14:30+00:00"
+}
