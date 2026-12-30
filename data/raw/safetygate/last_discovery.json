@@ -1,33 +1,33 @@
 {
-  "fetched_at": "2026-12-29T22:44:56+00:00",
+  "fetched_at": "2026-12-30T14:33:32+00:00",
   "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/en",
   "status": 200,
   "content_type": "application/xml;charset=UTF-8",
-  "bytes": 476109,
+  "bytes": 394735,
   "reports": [
     {
       "ref": "Report-2026-51",
       "lang": "es",
       "status": 200,
-      "bytes": 448302
+      "bytes": 400250
     },
     {
       "ref": "Report-2026-51",
       "lang": "en",
       "status": 200,
-      "bytes": 432498
+      "bytes": 384446
     },
     {
       "ref": "Report-2026-50",
       "lang": "es",
       "status": 200,
-      "bytes": 383668
+      "bytes": 341923
     },
     {
       "ref": "Report-2026-50",
       "lang": "en",
       "status": 200,
-      "bytes": 370087
+      "bytes": 328342
     }
   ]
 }
