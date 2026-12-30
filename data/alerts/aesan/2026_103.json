@@ -1,0 +1,51 @@
+{
+  "source": "aesan",
+  "id": "aesan-2026-103",
+  "url": "https://www.aesan.gob.es/alertas/2026_103",
+  "ref": "ES2026/777",
+  "title": "Alerta por posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa procedentes de España con materia prima de Brasil (Ref. ES2026/777)",
+  "date": "2026-12-30",
+  "category": null,
+  "summary": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Valencia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de la marca Salsafran",
+  "hazard": "otros",
+  "hazard_label": "Otros riesgos",
+  "allergens": [],
+  "products": [
+    {
+      "name": "Pimienta 5 bayas • Nombre de marca: Salsafran • Número de lote: 152 • Fecha de consumo preferente: distintas fechas de caducidad entre 2029 y 2030 • Peso de unidad: molinillo de 160 g • Temperatura: Ambiente Se adjuntan imágenes disponibles"
+    }
+  ],
+  "brands": [
+    "Salsafran"
+  ],
+  "distribution": "Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Valencia, Castilla-La Mancha, Extremadura, Aragón, La Rioja, Murcia, Cataluña, Madrid, y Galicia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas. Esta información ha sido trasladada a las autoridades competentes de las comunidades autónomas a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), con el objeto de que se verifique la retirada de los productos afectados de los canales de comercialización. Las semillas de Abrus precatorius contienen abrina, una toxina de elevada potencia incluso a dosis extremadamente bajas. La cocción doméstica habitual no destruye la toxina, por lo que el riesgo persiste incluso en alimentos cocinados. La sintomatología puede comenzar pasadas seis horas de la ingesta, aunque en términos generales suele demorarse de uno a tres días. El principal grupo de manifestaciones clínicas son las del tracto gastrointestinal, pudiendo aparecer dolor abdominal, vómitos (con sangre) diarrea y diarrea con sangre. A nivel del sistema nervioso central se ha descrito deterioro del nivel de conciencia, temblor generalizado, convulsiones y excepcionalmente encefalitis aguda desmielinizante y edema cerebral. Las semillas de Abrus precatorius pueden distinguirse macroscópicamente. Son duras, lisas y de forma ovoide o globosa. Son muy uniformes en tamaño, midiendo entre 5 y 7 mm de largo (unos 0,6 cm). Presentan una cubierta de color rojo escarlata muy brillante con una marcada mancha negra en la base.",
+  "regions": [
+    "andalucia",
+    "aragon",
+    "castilla-la-mancha",
+    "cataluna",
+    "extremadura",
+    "galicia",
+    "madrid",
+    "murcia",
+    "la-rioja"
+  ],
+  "nationwide": false,
+  "supermarkets": [],
+  "recommendations": [
+    "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+    "Se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos. En el caso de haber consumido alguno de los productos afectados y presentar alguna sintomatología compatible con lo descrito anteriormente, se recomienda acudir a un centro de salud."
+  ],
+  "images": [
+    "https://www.aesan.gob.es/dam/jcr:e73226a7-a349-4ad9-b7de-6fa08e0b6c9d/Logo+Bandera+Gob.+Min+25+aniv.webp",
+    "https://www.aesan.gob.es/dam/jcr:f2abbf6c-af1b-4df9-8186-fe96636d25ff/Captura%20de%20pantalla%20aa2026-12-30%20165549.2026-12-30-16-58-31.png",
+    "https://www.aesan.gob.es/dam/jcr:cadf5bab-4814-4efa-a157-29cfa5ce5f3c/Captura%20de%20pantalla%202026-12-30%20165536.2026-12-30-16-58-17.png",
+    "https://www.aesan.gob.es/dam/jcr:bb08307e-1c15-4d3c-b6d7-3c6fb43103b7/Semilla%20AP%201.2026-12-22-13-09-05.png",
+    "https://www.aesan.gob.es/dam/jcr:7ac8e1a7-a1ca-4682-991d-12eafd3405c2/Semilla%20AP%202.2026-12-22-13-06-54.png",
+    "https://www.aesan.gob.es/dam/jcr:ebbd501e-8a34-4b9e-97c6-f4f0a0528f9d/logo_aesan.png",
+    "https://www.aesan.gob.es/dam/jcr:37a062ea-c8e4-4396-bcdf-fe78999d3c04/Logo+Bandera+Gob.+Min+25+aniv-62px.webp"
+  ],
+  "first_seen": "2026-12-30T23:54:05+00:00",
+  "history": [],
+  "last_checked": "2026-12-30T23:54:05+00:00"
+}
